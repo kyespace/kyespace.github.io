@@ -287,7 +287,7 @@ article figcaption{font-size:var(--fs-xs);color:var(--muted);line-height:1.6;max
     </div>
     <div class="results" id="results"></div>
     <ol class="toc" id="toc"></ol>
-    <div class="navh" id="ptoch">논문 자세히 보기</div>
+    <div class="navh" id="ptoch">자세히 보기</div>
     <ol class="toc papers" id="ptoc"></ol>
     <div class="keys"><kbd>←</kbd> <kbd>→</kbd> 이전·다음 장 &nbsp; <kbd>/</kbd> 검색</div>
     <div class="theme" role="group" aria-label="테마">
@@ -545,7 +545,7 @@ function setPager(el, c){
 function goPaper(id, keepScroll){
   const p = PAPERS.find(x => x.id === id); cur = p.id;
   $("content").innerHTML = p.html;
-  $("eyebrow").innerHTML = `<span class="num">논문 자세히 보기</span>${p.grade ? `<span class="chip">등급 ${esc(p.grade)}</span>` : ""}${p.pdf ? `<a class="chip pdf" href="${esc(p.pdf)}" target="_blank" rel="noopener">PDF 원문 ↗</a>` : ""}`;
+  $("eyebrow").innerHTML = `<span class="num">자세히 보기</span>${p.grade ? `<span class="chip">등급 ${esc(p.grade)}</span>` : ""}${p.pdf ? `<a class="chip pdf" href="${esc(p.pdf)}" target="_blank" rel="noopener">PDF 원문 ↗</a>` : ""}`;
   $("mtitle").textContent = p.title; $("mnum").textContent = "논문";
   document.title = `${p.title} · 리뷰 에이전트 평가 스터디`;
   decorate();
